@@ -40,7 +40,10 @@ This repository brings together Python fundamentals, NumPy, Pandas, and SQL exer
 ├── pandas_kaggle/
 │   ├── create_read_write.ipynb
 │   ├── index_select_assign.ipynb
-│   └── summaryfunctions_maps.ipynb
+│   ├── summaryfunctions_maps.ipynb
+│   ├── grouping_sorting.ipynb
+│   ├── datatypes_missing_values.ipynb
+│   └── renaming_combining.ipynb
 │
 └── chinook_sql/
     ├── chinook_database_create.sql
@@ -93,9 +96,12 @@ Practising data manipulation and analysis using Pandas, following exercises from
 
 - Creating, reading, and writing DataFrames
 - Indexing, selecting, and assigning data
-- Summary functions
 - Mapping and applying functions
 - Exploring and summarizing datasets
+- Grouping and sorting
+- Imputation methods
+- Renaming columns and index
+- Merging / Joining datasets
 
 **Practice material:** Kaggle Pandas exercises and Jupyter notebooks.
 
